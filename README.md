@@ -1,4 +1,4 @@
-# Hello, I’m Sezer 👋
+# Hello, I’m CMain4 👋
 
 I build Python tools for running and exploring language models on my own machine. I’m interested in the work that turns a model into a usable application: making the first launch simple, keeping conversations available, and giving people control over what an assistant can do.
 
