@@ -48,3 +48,8 @@ I’m collecting workflows for tasks such as code review and coordinating coding
 
 - [Ollama Models](https://github.com/sezercoder-bot/ollama-models) is a snapshot of the model tags in my local Ollama installation.
 - [Agent Skills](https://github.com/sezercoder-bot/agent-skills) contains Turkish-language workflows for code review and coordinating coding agents.
+
+- [Rootkit Detection Education](https://github.com/sezercoder-bot/rootkit-detection-education) uses fictional Linux process records to practice recognizing possible signs of a rootkit and checking them against independent evidence.
+- [Prompt Injection Prevention Education](https://github.com/sezercoder-bot/prompt-injection-prevention-education) uses harmless examples to practice recognizing prompt injection and limiting its impact in AI applications.
+
+Bu iki eğitim projesini, rootkit belirtilerini tespit etmeyi ve yapay zekâ uygulamalarında prompt enjeksiyonunun etkisini önlemeyi öğretmek için hazırlıyorum. İçerikler Türkçe ve İngilizce.
