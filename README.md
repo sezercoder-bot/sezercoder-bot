@@ -14,7 +14,7 @@ Building it brought together three things I enjoy: connecting a model to an appl
 
 ### [Local AI & AI Tools (`local-ai-tools`)](https://github.com/sezercoder-bot/local-ai-tools)
 
-A hybrid (**Python + Go + TypeScript**) toolkit of **30+ zero-dependency AI tools** adapted for small and medium local models (7B–32B). It combines standalone CLI utilities (`inventory`, `compare`, `run`, `ask`, `search`, `csv-check`, `eval`) with 21 local-model-friendly agent tools for code exploration, safe patching, Git inspection, web reading, CSV/JSON/SQLite analysis, local memory, task tracking, and token budgeting — exposed through both an **MCP stdio server** and a direct **Ollama / OpenAI-compatible tool runner**. Browse the full [Tools & Agent Catalog](https://github.com/sezercoder-bot/local-ai-tools/blob/ilk-demo/TOOLS_CATALOG.md).
+A hybrid (**Python + Go + TypeScript**) toolkit of **40+ zero-dependency AI tools** adapted for small and medium local models (7B–32B). It combines standalone CLI utilities (`inventory`, `compare`, `run`, `ask`, `search`, `csv-check`, `eval`) with 30 local-model-friendly agent tools — including offline Context7-style doc indexing, Serena-style symbol navigation, Repomix bundling, Sequential Thinking, Git inspection, web/API reading, CSV/JSON/SQLite analysis, local memory, and token budgeting — exposed through an **MCP stdio server**, an **Ollama / OpenAI-compatible tool runner**, and an interactive **EN/TR Web Playground**. Browse the full [Tools & Agent Catalog](https://github.com/sezercoder-bot/local-ai-tools/blob/main/TOOLS_CATALOG.md).
 
 ## What I’m interested in
 
@@ -50,7 +50,7 @@ I’m collecting workflows for tasks such as code review and coordinating coding
 
 ## Explore my repositories
 
-- [Local AI & AI Tools](https://github.com/sezercoder-bot/local-ai-tools) is a hybrid Python + Go + TypeScript collection of 30+ local-model-friendly AI tools, an MCP stdio server, and an Ollama/llama.cpp tool runner.
+- [Local AI & AI Tools](https://github.com/sezercoder-bot/local-ai-tools) is a hybrid Python + Go + TypeScript collection of 40+ local-model-friendly AI tools, an MCP stdio server, an Ollama/llama.cpp tool runner, and an EN/TR Web Playground.
 - [Ollama Models](https://github.com/sezercoder-bot/ollama-models) is a snapshot of the model tags in my local Ollama installation.
 - [Agent Skills](https://github.com/sezercoder-bot/agent-skills) contains Turkish-language workflows for code review and coordinating coding agents.
 
