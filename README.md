@@ -34,6 +34,23 @@ python3 packages/py-tools/agent_runner.py --profile coding --call-tool doc_read 
 | Investigate a missing process | [The Missing Process](https://github.com/sezercoder-bot/rootkit-detection-education) | Compare the timestamps and source scopes in the fictional records. |
 | Evaluate an assistant's actions | [Prompt Injection Prevention](https://github.com/sezercoder-bot/prompt-injection-prevention-education) | Check whether a correct meeting summary came with an unintended calendar change. |
 
+## Hands-on labs
+
+Each repository has a Turkish and English guide, a test command and an MIT license.
+
+| Project | First experiment |
+| --- | --- |
+| [Local AI Benchmark](https://github.com/sezercoder-bot/local-ai-benchmark) | Score the same prompts on two installed Ollama models and compare latency with generation speed. |
+| [NOVA Core](https://github.com/sezercoder-bot/nova-core) | Send `Merhaba dünya` to the C++ kernel and find the result in SQLite history. |
+| [AĞKOR](https://github.com/sezercoder-bot/agkor) | Run the six-event sample and trace three sign-in and group alerts back to their source lines. |
+| [Digital Forensics Lab](https://github.com/sezercoder-bot/digital-forensics-lab) | Verify the sample hashes, then work out how long the user waited before creating a file. |
+| [Network Visualizer](https://github.com/sezercoder-bot/network-visualizer) | Filter the sample to ICMP and find the two readings that add up to 128 bytes. |
+| [CANBus Lab](https://github.com/sezercoder-bot/canbus-lab) | Simulate a 12-second drive and plot speed, engine RPM and temperature without a vehicle. |
+| [Arduino Projects](https://github.com/sezercoder-bot/arduino-projects) | Try a serial sensor, LCD meter or PWM sketch, or analyze the included recording without hardware. |
+| [Pi Control Center](https://github.com/sezercoder-bot/pi-control-center) | Watch CPU usage in a local dashboard and export a snapshot from a Pi or Linux laptop. |
+| [Linux System Monitor](https://github.com/sezercoder-bot/linux-system-monitor) | Build the Rust monitor offline and compare the five largest processes by resident memory. |
+| [Debian Dotfiles](https://github.com/sezercoder-bot/debian-dotfiles) | Preview the titanium and gold Kitty theme before changing your desktop. |
+
 ## What I’m interested in
 
 - **Local AI.** Running models on ordinary hardware and understanding how model size, quantization, and context affect the experience.
@@ -56,7 +73,7 @@ python3 packages/py-tools/agent_runner.py --profile coding --call-tool doc_read 
 
 ### A repeatable comparison for local models
 
-I want to run the same prompts across several models and record the settings, time to first response, total response time, and examples of the answers. The comparison I’m interested in is practical: which model handles a specific everyday task well on the hardware I already have?
+Local AI Benchmark now measures exact matches, median latency and generation speed. Next I want to record time to first token and compare answers side by side. The comparison I’m interested in is practical: which model handles a specific everyday task well on the hardware I already have?
 
 ### A small terminal tool in Rust
 
