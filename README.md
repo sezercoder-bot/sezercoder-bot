@@ -1,10 +1,20 @@
 # Hello, I’m CMain4 👋
 
-I build Python tools for running and exploring language models on my own machine. I’m interested in the work that turns a model into a usable application: making the first launch simple, keeping conversations available, and giving people control over what an assistant can do.
+I build local AI tools, desktop applications and small electronics projects. I work with C++, Rust, Python and TypeScript. I like experiments where I can follow a measurement from the first sensor reading or log entry to the chart that explains it.
 
-I like projects where I can see the whole system, from the terminal command that starts it to the file where it saves its state. A small tool with clear behavior is something I can come back to, understand again, and improve.
+**[Try three offline experiments](LABS.md)** · Follow a sign-in alert, find a missing sample in a simulated drive or compare two model runs using saved answers.
 
-## What I’ve built
+## Desktop projects
+
+| Application | How it works | Try it |
+| --- | --- | --- |
+| [AĞKOR](https://github.com/sezercoder-bot/agkor) | A Qt 6 interface runs a Rust engine on exported sign-in events. | Filter the sample by UTC hour and inspect the original line numbers. |
+| [NOVA Core](https://github.com/sezercoder-bot/nova-core) | The desktop and terminal share C++ text processing functions. SQLite history is optional in the desktop app. | Type a repeated word and watch the frequency bars change. |
+| [CANBus Lab](https://github.com/sezercoder-bot/canbus-lab) | A C++ simulator generates fictional drives for a Qt replay window. | Scrub through speed, RPM and temperature at the same instant. |
+
+Each desktop project includes a Debian 13 package build and a Turkish interface. The repositories include English and Turkish instructions.
+
+## Local AI and developer tools
 
 ### [Local Ollama Assistant](https://github.com/sezercoder-bot/local-ollama-agent)
 
@@ -51,34 +61,8 @@ Each repository has a Turkish and English guide, a test command and an MIT licen
 | [Linux System Monitor](https://github.com/sezercoder-bot/linux-system-monitor) | Build the Rust monitor offline and compare the five largest processes by resident memory. |
 | [Debian Dotfiles](https://github.com/sezercoder-bot/debian-dotfiles) | Preview the titanium and gold Kitty theme before changing your desktop. |
 
-## What I’m interested in
+## What I’m exploring next
 
-- **Local AI.** Running models on ordinary hardware and understanding how model size, quantization, and context affect the experience.
-- **Developer tools.** Terminal interfaces, small utilities, and workflows that make a repeated task easier to inspect and repeat.
-- **Software quality.** Clear failure messages, useful tests, reproducible examples, and documentation that helps someone run a project for the first time.
-- **Systems programming.** Understanding memory, resource use, concurrency, and the trade-offs that become visible when a tool has to run on a real machine.
-
-## Programming languages I like and want to explore
-
-| Language | What interests me |
-| --- | --- |
-| **Python** | I’ve used it to build the Local Ollama Assistant. I like how quickly I can move from a small experiment to a tool with an interface and persistent state. |
-| **C** | Learning what memory, data layout, and resource management look like when the program handles them directly. |
-| **C++** | Exploring how libraries and abstractions can coexist with control over performance. |
-| **Rust** | Seeing how ownership and the type system shape the design of command-line tools and concurrent programs. |
-| **Java** | Understanding how JVM applications are organized and maintained as they grow. |
-| **C#** | Exploring the .NET ecosystem and how it supports desktop applications and developer tools. |
-
-## What I want to explore next
-
-### A repeatable comparison for local models
-
-Local AI Benchmark now measures exact matches, median latency and generation speed. Next I want to record time to first token and compare answers side by side. The comparison I’m interested in is practical: which model handles a specific everyday task well on the hardware I already have?
-
-### A small terminal tool in Rust
-
-I’d like to build a command-line utility that reads a folder of benchmark results and summarizes them as a table. It would give me a concrete way to learn about ownership, file I/O, and error handling while making the model experiments easier to revisit.
-
-### More reusable agent skills
-
-I’m collecting workflows for tasks such as code review and coordinating coding agents. I want each skill to describe what it needs, what it produces, and how to check its work so it can be adapted to another project.
+- **Local inference.** I want to compare response quality across context sizes while keeping the input cases and hardware fixed.
+- **Embedded systems.** I’m interested in the difference between a real change in a sensor signal and a short spike. The Arduino examples let me test the filtering logic before using a board.
+- **Desktop testing.** I want to compare how the same Qt applications behave on GNOME and Hyprland, including keyboard navigation and display scaling.
