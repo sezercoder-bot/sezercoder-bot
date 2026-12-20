@@ -1,1 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-label="SEZER — cybersecurity, local AI and embedded systems"><title>SEZER — cybersecurity, local AI and embedded systems</title><g font-family="DejaVu Sans, Arial, sans-serif" color="#f4f1e9"><rect x="1" y="1" width="998" height="248" rx="19" fill="#101217" stroke="#363a43" stroke-width="2"/><defs><linearGradient id="metal" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#181c23"/><stop offset="1" stop-color="#101217"/></linearGradient></defs><rect x="2" y="2" width="996" height="246" rx="18" fill="url(#metal)"/><path d="M710 20H970V228H805M720 46H945V202H840M766 72H920V175H875" stroke="#363a43" stroke-width="2" fill="none"/><circle cx="970" cy="228" r="4" fill="#ecc47d"/><circle cx="805" cy="228" r="4" fill="#ecc47d"/><path d="M832 75L904 101V161L832 187L760 161V101Z" fill="#242831" stroke="#ecc47d" stroke-width="2"/><path d="M812 115L792 131L812 147M852 115L872 131L852 147M841 109L823 153" stroke="#ecc47d" stroke-width="4" stroke-linecap="round" fill="none"/><text x="40" y="43" font-size="17" font-weight="700" fill="#ecc47d" font-family="DejaVu Sans Mono, monospace" letter-spacing="2">SOFTWARE  /  SYSTEMS</text><circle cx="297" cy="37" r="5" fill="#89d6c4"><animate attributeName="opacity" values="1;0.35;1" dur="3s" repeatCount="indefinite"/></circle><text x="38" y="115" font-size="76" font-weight="700" fill="#f4f1e9" letter-spacing="2">SEZER</text><text x="42" y="154" font-size="24" font-weight="400" fill="#aeb8c8">@sezercoder-bot  ·  Türkiye</text><text x="42" y="195" font-size="25" font-weight="600" fill="#f4f1e9">Cybersecurity · Local AI · Embedded systems</text><text x="42" y="225" font-size="20" font-weight="400" fill="#aeb8c8">Building, testing and learning in public.</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-label="SEZER — cybersecurity, local AI and embedded systems"><title>SEZER — cybersecurity, local AI and embedded systems</title><style>
+@keyframes drift {0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes ring {0%,100%{opacity:.3}50%{opacity:.85}}
+@keyframes scan {0%,100%{stroke-dashoffset:0}50%{stroke-dashoffset:-238}}
+@keyframes sweep {0%{transform:translateX(-14px);opacity:0}25%{opacity:1}75%{opacity:1}100%{transform:translateX(14px);opacity:0}}
+@keyframes reveal {0%,8%{transform:scaleX(.1)}35%,100%{transform:scaleX(1)}}
+@keyframes arrow {0%,100%{transform:translateX(-2px)}50%{transform:translateX(4px)}}
+@keyframes flow {0%{stroke-dashoffset:60}100%{stroke-dashoffset:0}}
+@keyframes cursor {0%,45%{opacity:1}55%,100%{opacity:0}}
+.mask-float{animation:drift 4s ease-in-out infinite}
+.ring{animation:ring 4s ease-in-out infinite}
+.circuit{animation:scan 8s linear infinite}
+.scan-dot{animation:sweep 4s ease-in-out infinite}
+.bar-fill{transform-box:fill-box;transform-origin:left center;animation:reveal 7s ease-in-out infinite}
+.arrow{animation:arrow 3s ease-in-out infinite}
+.flow{animation:flow 4s linear infinite}
+.cursor{animation:cursor 1.5s steps(1) infinite}
+@media (prefers-reduced-motion:reduce){.mask-float,.ring,.circuit,.scan-dot,.bar-fill,.arrow,.flow,.cursor{animation:none!important}}
+</style><g font-family="DejaVu Sans, Arial, sans-serif" color="#f4f1e9"><rect x="1" y="1" width="998" height="248" rx="19" fill="#101217" stroke="#363a43" stroke-width="2"/><defs><linearGradient id="metal" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#181c23"/><stop offset="1" stop-color="#101217"/></linearGradient></defs><rect x="2" y="2" width="996" height="246" rx="18" fill="url(#metal)"/><path d="M710 20H970V228H805M720 46H945V202H840M766 72H920V175H875" stroke="#363a43" stroke-width="2" fill="none"/><circle cx="970" cy="228" r="4" fill="#ecc47d"/><circle cx="805" cy="228" r="4" fill="#ecc47d"/><g aria-label="Fsociety-inspired mask emblem">
+          <circle cx="847" cy="125" r="88" fill="#242831" stroke="#363a43" stroke-width="1.5"/>
+          <circle class="ring" cx="847" cy="125" r="95" fill="none" stroke="#ecc47d" stroke-width="1.3" stroke-dasharray="3 7" opacity=".65"/>
+          <circle cx="847" cy="125" r="81" fill="none" stroke="#ecc47d" stroke-width="1.5" opacity=".7"/>
+          <path class="circuit" d="M710 20H970V228H805" fill="none" stroke="#ecc47d" stroke-width="2.4" stroke-dasharray="34 204" opacity=".85"/>
+          <g class="mask-float">
+          <g transform="translate(847 125) scale(.94) translate(-76 -95)">
+            <defs><linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5dd"/><stop offset=".62" stop-color="#e4c7a6"/><stop offset="1" stop-color="#b78d70"/></linearGradient><linearGradient id="stache"><stop stop-color="#d7d9d6"/><stop offset=".5" stop-color="#fffdf5"/><stop offset="1" stop-color="#dedfd7"/></linearGradient></defs>
+            <path d="M23 65Q12 56 13 76Q13 91 25 101M129 65Q140 56 139 76Q139 91 127 101" fill="#c8a58e" stroke="#392c29" stroke-width="2"/>
+            <path d="M76 13C38 13 21 34 22 69L25 104Q28 130 46 148L62 164Q76 176 90 164L106 148Q124 130 127 104L130 69C131 34 114 13 76 13Z" fill="url(#face)" stroke="#ecc47d" stroke-width="2.2"/>
+            <path d="M32 55Q45 31 72 50Q53 45 44 60ZM120 55Q107 31 80 50Q99 45 108 60Z" fill="#24211f" stroke="#24211f" stroke-width="1.2"/>
+            <path d="M32 67Q49 52 67 65Q52 80 37 73ZM120 67Q103 52 85 65Q100 80 115 73Z" fill="#15171b" stroke="#694d40" stroke-width="1.6"/>
+            <path d="M37 81Q51 89 63 81M89 81Q101 89 115 81M40 34Q51 27 64 32M88 32Q101 27 112 34" fill="none" stroke="#a67d65" stroke-width="2.2" stroke-linecap="round" opacity=".8"/>
+            <path d="M75 60Q69 80 64 91Q69 98 76 97Q83 98 88 91Q83 80 77 60" fill="#e3be9f" stroke="#a47861" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M63 93Q67 90 71 94M81 94Q85 90 89 93" fill="none" stroke="#41312d" stroke-width="3" stroke-linecap="round"/>
+            <path d="M34 88Q30 111 38 122M118 88Q122 111 114 122" fill="none" stroke="#b68a70" stroke-width="2" stroke-linecap="round"/>
+            <path d="M50 120Q76 131 102 120Q92 145 76 147Q60 145 50 120Z" fill="#292224" stroke="#97654e" stroke-width="1.2"/>
+            <path d="M59 125Q76 133 93 125L88 132Q76 137 64 132Z" fill="#fff2d4"/>
+            <path d="M76 102C65 95 59 101 48 107C40 111 32 107 35 99C19 108 30 125 45 124C59 124 69 117 76 111C83 117 93 124 107 124C122 125 133 108 117 99C120 107 112 111 104 107C93 101 87 95 76 102Z" fill="url(#stache)" stroke="#9c8b78" stroke-width="1.4"/>
+            <path d="M43 139Q75 169 109 139M63 156Q76 161 89 156" fill="none" stroke="#ac866c" stroke-width="1.6" stroke-linecap="round"/>
+          </g></g>
+          <path d="M748 125h12m174 0h12" stroke="#ecc47d" stroke-width="2" opacity=".7" stroke-linecap="round"/>
+          <circle class="scan-dot" cx="847" cy="220" r="3" fill="#89d6c4"/>
+        </g><text x="40" y="43" font-size="17" font-weight="700" fill="#ecc47d" font-family="DejaVu Sans Mono, monospace" letter-spacing="2">SOFTWARE  /  SYSTEMS</text><circle class="ring" cx="297" cy="37" r="5" fill="#89d6c4"/><text x="38" y="115" font-size="76" font-weight="700" fill="#f4f1e9" letter-spacing="2">SEZER</text><rect class="cursor" x="335" y="66" width="6" height="46" rx="2" fill="#ecc47d" opacity=".9"/><text x="42" y="154" font-size="24" font-weight="400" fill="#aeb8c8">@sezercoder-bot  ·  Türkiye</text><text x="42" y="195" font-size="25" font-weight="600" fill="#f4f1e9">Cybersecurity · Local AI · Embedded systems</text><text x="42" y="225" font-size="20" font-weight="400" fill="#aeb8c8">Building, testing and learning in public.</text></g></svg>
