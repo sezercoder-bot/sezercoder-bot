@@ -1,0 +1,102 @@
+{
+  "as_of": "2026-12-20",
+  "scope": "Public project repositories, excluding the profile repository.",
+  "repositories": [
+    {
+      "name": "agent-skills",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "agkor",
+      "language": "C++",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "arduino-projects",
+      "language": "C++",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "canbus-lab",
+      "language": "C++",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "debian-dotfiles",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "digital-forensics-lab",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "linux-system-monitor",
+      "language": "Rust",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "local-ai-benchmark",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "local-ai-tools",
+      "language": "Python",
+      "stars": 2,
+      "forks": 0
+    },
+    {
+      "name": "local-ollama-agent",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "network-visualizer",
+      "language": "C++",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "nova-core",
+      "language": "C++",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "ollama-models",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "pi-control-center",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "prompt-injection-prevention-education",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "rootkit-detection-education",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0
+    }
+  ]
+}
