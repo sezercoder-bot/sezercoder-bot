@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-26",
   "scope": "Public project repositories, excluding the profile repository.",
   "repositories": [
     {
@@ -34,6 +34,24 @@
     },
     {
       "name": "digital-forensics-lab",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "divine-call-demo",
+      "language": null,
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "divine-call-releases",
+      "language": null,
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "freefall-tr",
       "language": "Python",
       "stars": 1,
       "forks": 0

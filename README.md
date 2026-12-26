@@ -3,85 +3,80 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/hero-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/hero-dark.svg">
-  <img src="./profile/cards/hero-dark.svg" alt="Sezer — Cybersecurity, local AI, embedded systems" width="100%">
+  <img src="./profile/cards/hero-dark.svg" alt="Sezer — Defensive security, local AI, and systems" width="100%">
 </picture>
 
-[Projects](PROJECTS.md) · [Offline labs](LABS.md) · [Repositories](https://github.com/sezercoder-bot?tab=repositories)
+[Projects](PROJECTS.md) · [Offline Labs](LABS.md) · [Repositories](https://github.com/sezercoder-bot?tab=repositories)
+
+</div>
+
+I build offline-first defensive security tools, local AI workflows, and Linux/embedded software. Most of my public work focuses on deterministic analysis, local model orchestration, and low-level systems programming.
+
+<div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg">
-  <img src="./profile/cards/about-dark.svg" alt="About Sezer — desktop applications, local AI, electronics and defensive security" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/overview-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/overview-dark.svg">
+  <img src="./profile/cards/overview-dark.svg" alt="Repository overview and language distribution" width="100%">
 </picture>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/toolbox-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/toolbox-dark.svg">
-  <img src="./profile/cards/toolbox-dark.svg" alt="Toolbox — programming languages, desktop software and embedded systems" width="100%">
-</picture>
-
-<p><picture>
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/snapshot-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/snapshot-dark.svg">
-  <img src="./profile/cards/snapshot-dark.svg" alt="16 public project repositories, 17 repository stars as of 20 December 2026" width="49%">
-</picture><picture>
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/languages-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg">
-  <img src="./profile/cards/languages-dark.svg" alt="Primary languages: Python 6, C++ 5, JavaScript 4, Rust 1 repositories" width="49%">
-</picture></p>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/workflow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/workflow-dark.svg">
-  <img src="./profile/cards/workflow-dark.svg" alt="Evidence workflow — AĞKOR, local evidence workspace, NOVA" width="100%">
+  <img src="./profile/cards/workflow-dark.svg" alt="Offline evidence workflow: AĞKOR to Local Workspace to NOVA Core" width="100%">
 </picture>
 
 </div>
 
-## Featured projects
+---
 
-<div align="center">
+## Repositories by Category
 
-<p><a href="https://github.com/sezercoder-bot/agkor/releases/tag/v1.6.0"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/agkor-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/agkor-dark.svg">
-  <img src="./profile/cards/agkor-dark.svg" alt="AĞKOR — Sign-in event correlation. UTC date scope and alert chains · v1.6.0" width="49%">
-</picture></a><a href="https://github.com/sezercoder-bot/nova-core/releases/tag/v1.6.0"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/nova-core-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/nova-core-dark.svg">
-  <img src="./profile/cards/nova-core-dark.svg" alt="NOVA Core — Offline evidence review. Save and resume checklists · v1.6.0" width="49%">
-</picture></a></p>
+### Defensive Security & Digital Forensics
+Offline log correlation, evidence integrity verification, and defensive security labs.
 
-<p><a href="https://github.com/sezercoder-bot/local-ollama-agent"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/local-ollama-agent-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/local-ollama-agent-dark.svg">
-  <img src="./profile/cards/local-ollama-agent-dark.svg" alt="Local Ollama Agent — Local model chat and history. Permission-aware coding tools" width="49%">
-</picture></a><a href="https://github.com/sezercoder-bot/canbus-lab"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/canbus-lab-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/canbus-lab-dark.svg">
-  <img src="./profile/cards/canbus-lab-dark.svg" alt="CANBus Lab — Simulated vehicle telemetry. Replay speed, RPM and temperature" width="49%">
-</picture></a></p>
+| Repository | Stack | Summary |
+| --- | --- | --- |
+| [agkor](https://github.com/sezercoder-bot/agkor/releases/tag/v1.6.0) | C++ · Qt 6 · Rust | Offline Windows and Linux sign-in event correlation with UTC date scope and alert chains (`v1.6.0`). |
+| [nova-core](https://github.com/sezercoder-bot/nova-core/releases/tag/v1.6.0) | C++ · Python · SQLite | C++ task kernel with a Python CLI and SQLite result history for offline evidence review (`v1.6.0`). |
+| [digital-forensics-lab](https://github.com/sezercoder-bot/digital-forensics-lab) | Python | Fictional case workspace for practicing SHA-256 verification and UTC timeline reconstruction. |
+| [network-visualizer](https://github.com/sezercoder-bot/network-visualizer) | C++ · Qt 6 | Desktop chart explorer for offline traffic summaries grouped by protocol. |
+| [rootkit-detection-education](https://github.com/sezercoder-bot/rootkit-detection-education) | Python | Bilingual defensive exercise on detecting rootkit indicators using fictional Linux process records. |
+| [prompt-injection-prevention-education](https://github.com/sezercoder-bot/prompt-injection-prevention-education) | Python | Bilingual defensive exercises on recognizing and preventing prompt injection in AI applications. |
 
-<p><a href="https://github.com/sezercoder-bot/digital-forensics-lab"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/digital-forensics-lab-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/digital-forensics-lab-dark.svg">
-  <img src="./profile/cards/digital-forensics-lab-dark.svg" alt="Digital Forensics Lab — Explore synthetic evidence. Practice integrity checks" width="49%">
-</picture></a><a href="https://github.com/sezercoder-bot/linux-system-monitor"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/linux-system-monitor-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/linux-system-monitor-dark.svg">
-  <img src="./profile/cards/linux-system-monitor-dark.svg" alt="Linux System Monitor — Observe process and memory use. Local system measurements" width="49%">
-</picture></a></p>
+### Local AI & Agent Tooling
+Local LLM runners, model benchmarking, coding-agent skills, and voice/command tooling.
 
-</div>
+| Repository | Stack | Summary |
+| --- | --- | --- |
+| [local-ai-tools](https://github.com/sezercoder-bot/local-ai-tools) | Python · Go · TypeScript | Toolkit of 50+ zero-dependency AI tools, MCP server, Ollama/llama.cpp runner, and remote gateway. |
+| [local-ollama-agent](https://github.com/sezercoder-bot/local-ollama-agent) | Python | Local model chat, session history, and permission-aware coding tools. |
+| [local-ai-benchmark](https://github.com/sezercoder-bot/local-ai-benchmark) | Python | Compare installed Ollama tags using exact-answer cases, timing, and memory samples. |
+| [ollama-models](https://github.com/sezercoder-bot/ollama-models) | JavaScript | Inventory and metadata of models in a local Ollama installation. |
+| [agent-skills](https://github.com/sezercoder-bot/agent-skills) | JavaScript | Reusable Turkish-language skills for code review and coding-agent orchestration. |
+| [freefall-tr](https://github.com/sezercoder-bot/freefall-tr) | Python | Linux, Turkish voice/command, game mode, and hybrid UI fork of Freefall. |
 
-## Explore the rest
+### Systems, Linux & Embedded Hardware
+System telemetry, vehicle bus simulation, Raspberry Pi dashboards, and Debian configuration.
 
-| Focus | Projects |
-| --- | --- |
-| Local AI | [Local AI Tools](https://github.com/sezercoder-bot/local-ai-tools) · [Local AI Benchmark](https://github.com/sezercoder-bot/local-ai-benchmark) · [Ollama Models](https://github.com/sezercoder-bot/ollama-models) · [Agent Skills](https://github.com/sezercoder-bot/agent-skills) |
-| Security education | [Network Visualizer](https://github.com/sezercoder-bot/network-visualizer) · [The Missing Process](https://github.com/sezercoder-bot/rootkit-detection-education) · [Prompt Injection Prevention](https://github.com/sezercoder-bot/prompt-injection-prevention-education) |
-| Hardware & Linux | [Arduino Projects](https://github.com/sezercoder-bot/arduino-projects) · [Pi Control Center](https://github.com/sezercoder-bot/pi-control-center) · [Debian Dotfiles](https://github.com/sezercoder-bot/debian-dotfiles) |
+| Repository | Stack | Summary |
+| --- | --- | --- |
+| [linux-system-monitor](https://github.com/sezercoder-bot/linux-system-monitor) | Rust | Terminal monitor for CPU, memory, disk, processes, and optional NVIDIA metrics. |
+| [canbus-lab](https://github.com/sezercoder-bot/canbus-lab) | C++ · Python | C++ driving simulator and Python chart renderer for fictional CAN frames. |
+| [pi-control-center](https://github.com/sezercoder-bot/pi-control-center) | JavaScript | Loopback dashboard for Raspberry Pi OS and Linux with live charts and JSON snapshots. |
+| [arduino-projects](https://github.com/sezercoder-bot/arduino-projects) | C++ | Arduino Uno R3 sketches for serial sampling, I2C LCD output, and PWM brightness control. |
+| [debian-dotfiles](https://github.com/sezercoder-bot/debian-dotfiles) | JavaScript · Lua | Titanium and gold theme for Hyprland, Lua, and Kitty with Turkish keyboard settings. |
+
+### Games & Playable Builds
+Public demos and binary releases.
+
+| Repository | Stack | Summary |
+| --- | --- | --- |
+| [divine-call-demo](https://github.com/sezercoder-bot/divine-call-demo) | Releases | Public Windows demo and playable build for *Divine Call*. |
+| [divine-call-releases](https://github.com/sezercoder-bot/divine-call-releases) | Releases | Closed-source Windows application releases (`.exe`) for *Divine Call*. |
+
+---
 
 **[Read the detailed project guide](PROJECTS.md)** · **[Try three offline experiments](LABS.md)**
 
-<sub>Portfolio statistics are a dated public-repository snapshot. Primary language counts represent repositories, not lines of code.</sub>
+<sub>Public repository snapshot as of 2026-12-26 (19 project repositories, excluding this profile repository).</sub>
