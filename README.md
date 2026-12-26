@@ -1,5 +1,9 @@
 <div align="center">
 
+<p align="right">
+  <a href="https://github.com/sezercoder-bot"><img src="https://img.shields.io/badge/EN-c9a86a?style=flat-square" alt="English" /></a><a href="https://github.com/sezercoder-bot/sezercoder-bot/blob/main/README.tr.md"><img src="https://img.shields.io/badge/TR-21262d?style=flat-square" alt="Türkçe" /></a>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/hero-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/hero-dark.png">
@@ -8,16 +12,24 @@
 
 [Projects](PROJECTS.md) · [Offline Labs](LABS.md) · [Repositories](https://github.com/sezercoder-bot?tab=repositories)
 
-</div>
+<br />
 
-I build offline-first defensive security tools, local AI workflows, and Linux/embedded software. Most of my public work focuses on deterministic analysis, local model orchestration, and low-level systems programming.
-
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/about-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg">
+  <img src="./profile/cards/about-dark.svg" alt="About — git log" width="100%">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/overview-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/overview-dark.svg">
   <img src="./profile/cards/overview-dark.svg" alt="Repository overview and language distribution" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/streak-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg">
+  <img src="./profile/cards/streak-dark.svg" alt="52-week contribution graph" width="100%">
 </picture>
 
 <picture>
@@ -77,6 +89,16 @@ Public demos and binary releases.
 
 ---
 
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/footer-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/footer-dark.svg">
+  <img src="./profile/cards/footer-dark.svg" alt="git push origin main" width="100%">
+</picture>
+
 **[Read the detailed project guide](PROJECTS.md)** · **[Try three offline experiments](LABS.md)**
 
 <sub>Public repository snapshot as of 2026-12-26 (19 project repositories, excluding this profile repository).</sub>
+
+</div>
