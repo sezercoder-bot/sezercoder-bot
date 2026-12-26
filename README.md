@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/hero-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/hero-dark.svg">
-  <img src="./profile/cards/hero-dark.svg" alt="Sezer — Defensive security, local AI, and systems" width="100%">
+  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/hero-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/hero-dark.png">
+  <img src="./profile/cards/hero-dark.png" alt="Sezer — Defensive security, local AI, and systems" width="100%">
 </picture>
 
 [Projects](PROJECTS.md) · [Offline Labs](LABS.md) · [Repositories](https://github.com/sezercoder-bot?tab=repositories)
