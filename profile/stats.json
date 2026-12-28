@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "scope": "Public project repositories, excluding the profile repository.",
   "contributions": {
-    "total": 255,
-    "active_days": 14,
-    "longest_streak": 4,
-    "current_streak": 4
+    "total": 257,
+    "active_days": 15,
+    "longest_streak": 5,
+    "current_streak": 5
   },
   "repositories": [
     {
@@ -96,6 +96,12 @@
       "name": "nova-core",
       "language": "C++",
       "stars": 1,
+      "forks": 0
+    },
+    {
+      "name": "obs-lumni-oto-yayin",
+      "language": "Python",
+      "stars": 0,
       "forks": 0
     },
     {
