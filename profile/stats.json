@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "scope": "Public project repositories, excluding the profile repository.",
   "contributions": {
     "total": 259,
     "active_days": 15,
     "longest_streak": 5,
-    "current_streak": 5
+    "current_streak": 0
   },
   "repositories": [
     {
